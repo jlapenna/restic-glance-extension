@@ -12,8 +12,9 @@ interaction and backup queries; `src/main.py` owns HTTP/cache lifecycle;
 Repository aliases, repository URLs, command arguments and passwords are
 sensitive operational data; use synthetic fixtures and bounded diagnostics.
 
-Use Python 3.14 as declared in pyproject.toml. For documentation, validate
-routes/frontmatter and compile tracked Python without importing the app.
+Use the Python version in [`.python-version`](../../../.python-version).
+For documentation, validate routes/frontmatter and compile tracked Python
+without importing the app.
 This baseline has no tracked test suite; syntax checks do not prove timeout,
 cache recovery or widget behavior. A behavioral change needs a meaningful
 synthetic subprocess/cache or HTTP contract before claiming those outcomes.
